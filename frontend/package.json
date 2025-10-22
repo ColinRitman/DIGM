@@ -4,12 +4,14 @@
   "private": true,
   "homepage": "https://digm.usexfg.org",
   "dependencies": {
+    "@octokit/rest": "^20.0.2",
     "@stellar/stellar-sdk": "^13.3.0",
     "@stellar/wallet-sdk": "^0.11.2",
     "@types/node": "^16.18.0",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
     "autoprefixer": "^10.4.0",
+    "crypto-js": "^4.2.0",
     "ethers": "^6.8.0",
     "gun": "^0.2020.1241",
     "node-fetch": "^3.3.0",
@@ -50,6 +52,7 @@
     ]
   },
   "devDependencies": {
+    "@types/crypto-js": "^4.2.1",
     "@types/gun": "^0.9.6",
     "@types/node-fetch": "^2.6.0",
     "gh-pages": "^6.1.0"
